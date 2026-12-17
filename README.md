@@ -1,5 +1,7 @@
 # Pay-bot
 
+📖 **Batafsil maqola (o'zbekcha):** [Pay-bot: Telegram ichida to‘lov qabul qiladigan bot](https://blog.abdusoft.uz/pay-bot-telegram-tolov-bot)
+
 Payme va Click orqali to'lov qabul qiladigan Telegram bot.
 
 Mijoz chatdan chiqmasdan to'laydi, tizim to'lovni o'zi tasdiqlaydi — chek rasmini tekshirish shart emas.
